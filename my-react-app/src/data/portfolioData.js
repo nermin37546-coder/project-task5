@@ -1,0 +1,98 @@
+export const skills = [
+    { name: "React", level: 90 },
+    { name: "JavaScript", level: 88 },
+    { name: "HTML & CSS", level: 95 },
+    { name: "Bootstrap", level: 92 },
+    { name: "Git & GitHub", level: 85 },
+];
+
+export const stats = [
+    { number: "2+", label: "سنوات خبرة" },
+    { number: "15+", label: "مشروع مكتمل" },
+    { number: "10+", label: "عميل مستفيد" },
+];
+
+export const projects = [{
+        id: 1,
+        title: "منصة تعليمية تفاعلية (Career Launch)",
+        description: "واجهة منصة تعليمية متكاملة لعرض المسارات التدريبية وتطوير المهارات بتصميم متجاوب.",
+        category: "ويب",
+        gradient: "linear-gradient(135deg, #ec4899, #8b5cf6)",
+        icon: "🎓",
+        demoUrl: "https://nermin37546-coder.github.io",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+    {
+        id: 2,
+        title: "تطبيق إدارة المهام (To-Do List)",
+        description: "إضافة وتعديل وحذف المهام اليومية مع حفظ محلي للبيانات (Local Storage) وواجهة سلسة.",
+        category: "تطبيق",
+        gradient: "linear-gradient(135deg, #3b82f6, #06b6d4)",
+        icon: "☑️",
+        demoUrl: "https://nermin37546-coder.github.io",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+    {
+        id: 3,
+        title: "موقع مطعم إلكتروني (Restaurant UI)",
+        description: "تصميم واجهة مطعم عصرية لعرض قائمة الطعام والحجوزات بتجربة مستخدم سريعة.",
+        category: "ويب",
+        gradient: "linear-gradient(135deg, #f97316, #eab308)",
+        icon: "🍽️",
+        demoUrl: "https://nermin37546-coder.github.io",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+    {
+        id: 4,
+        title: "المتحف الافتراضي لتراث سيناء",
+        description: "مشروع تفاعلي يوثق التراث والتاريخ والبيئة السيناوية لخدمة المقررات الدراسية.",
+        category: "أخرى",
+        gradient: "linear-gradient(135deg, #8b5cf6, #3b82f6)",
+        icon: "🏛️",
+        demoUrl: "https://nermin37546-coder.github.io",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+    {
+        id: 5,
+        title: "لوحة تحليل مبيعات التجزئة",
+        description: "تحليل بيانات المبيعات وتصور المؤشرات الإحصائية باستخدام Python و Excel.",
+        category: "أخرى",
+        gradient: "linear-gradient(135deg, #06b6d4, #10b981)",
+        icon: "📊",
+        demoUrl: "https://github.com/nermin37546-coder",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+    {
+        id: 6,
+        title: "الموقع الشخصي (Portfolio)",
+        description: "موقع شخصي تفاعلي مبني بـ React لعرض الخبرات والمشاريع والمقالات التقنية.",
+        category: "تطبيق",
+        gradient: "linear-gradient(135deg, #f43f5e, #fb923c)",
+        icon: "💻",
+        demoUrl: "https://nermin37546-coder.github.io",
+        codeUrl: "https://github.com/nermin37546-coder",
+    },
+];
+
+export const blogPosts = [{
+        id: 1,
+        title: "أفضل إضافات VS Code",
+        date: "20 نوفمبر 2026",
+        badge: "VS Code",
+        color: "#3b82f6",
+    },
+    {
+        id: 2,
+        title: "دليل شامل لتعلم React",
+        date: "15 نوفمبر 2026",
+        badge: "⚛️",
+        color: "#06b6d4",
+    },
+    {
+        id: 3,
+        title: "أساسيات Git و GitHub",
+        date: "10 نوفمبر 2026",
+        badge: "Git",
+        color: "#f97316",
+    },
+];
